@@ -139,11 +139,10 @@ func toStarlarkServiceConfig(serviceName string, serviceConfig *service.ServiceC
 	args := []starlark.Value{
 		starlark.String(serviceConfig.GetContainerImageName()), // image
 		ports,       // ports
-		publicPorts, // publicPorts
-		starlark.Bool(serviceConfig.GetPublishUdp()), // publish_udp
+		publicPorts, // public_ports
 		files,       // files
-		stringArrayToStarlarkList(serviceConfig.GetEntrypointArgs()), // entrypointArgs
-		stringArrayToStarlarkList(serviceConfig.GetCmdArgs()),        // cmdArgs
+		stringArrayToStarlarkList(serviceConfig.GetEntrypointArgs()), // entrypoint
+		stringArrayToStarlarkList(serviceConfig.GetCmdArgs()),        // cmd
 		envVars, // env_vars
 		starlark.String(serviceConfig.GetPrivateIPAddrPlaceholder()),         // private_ip_address_placeholder
 		starlark.MakeUint64(serviceConfig.GetCPUAllocationMillicpus()),       // DEPRECATED cpu_allocation
@@ -155,12 +154,13 @@ func toStarlarkServiceConfig(serviceName string, serviceConfig *service.ServiceC
 		starlark.None,       // TODO ready_conditions - these are not accessible it seems
 		labels,              // labels
 		starlark.None,       // TODO user
-		tolerationsStarlark, // TODO tolerations
+		tolerationsStarlark, // tolerations
 		nodeSelectors,       // node_selectors
 		filesToBeMoved,      // files_to_be_moved
 		starlark.Bool(serviceConfig.GetTiniEnabled()), // tini_enabled
 		starlark.Bool(serviceConfig.GetTtyEnabled()),  // tty_enabled
-		stringArrayToStarlarkList([]string{}),         // init_commands (new field)
+		starlark.None,                                 // TODO devices
+		starlark.Bool(serviceConfig.GetPublishUdp()),  // publish_udp
 	}
 
 	argumentDefinitions := service_config.NewServiceConfigType().Arguments
