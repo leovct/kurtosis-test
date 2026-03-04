@@ -10,7 +10,7 @@ require (
 	github.com/kurtosis-tech/kurtosis/core/files_artifacts_expander v0.0.0 // indirect
 	github.com/kurtosis-tech/kurtosis/name_generator v0.0.0 // indirect
 	github.com/kurtosis-tech/kurtosis/path-compression v0.0.0 // indirect
-	github.com/kurtosis-tech/stacktrace v0.0.0 // indirect
+	github.com/kurtosis-tech/stacktrace v0.0.0-20211028211901-1c67a77b5409 // indirect
 	github.com/sirupsen/logrus v1.9.3
 	github.com/spf13/cobra v1.8.1
 )
@@ -108,22 +108,21 @@ require (
 	sigs.k8s.io/structured-merge-diff/v4 v4.2.3 // indirect
 )
 
-replace github.com/kurtosis-tech/kurtosis/container-engine-lib v0.0.0 => github.com/kurtosis-tech/kurtosis/container-engine-lib v0.0.0-20260304190913-6e6b1bd61278
+replace github.com/kurtosis-tech/kurtosis/container-engine-lib v0.0.0 => github.com/kurtosis-tech/kurtosis/container-engine-lib v0.0.0-20260304051451-6e6b1bd61278
 
-replace github.com/kurtosis-tech/kurtosis/core/files_artifacts_expander v0.0.0 => github.com/kurtosis-tech/kurtosis/core/files_artifacts_expander v0.0.0-20260304190913-6e6b1bd61278
+replace github.com/kurtosis-tech/kurtosis/core/files_artifacts_expander v0.0.0 => github.com/kurtosis-tech/kurtosis/core/files_artifacts_expander v0.0.0-20260304051451-6e6b1bd61278
 
-replace github.com/kurtosis-tech/kurtosis/core/launcher v0.0.0 => github.com/kurtosis-tech/kurtosis/core/launcher v0.0.0-20260304190913-6e6b1bd61278
+replace github.com/kurtosis-tech/kurtosis/core/launcher v0.0.0 => github.com/kurtosis-tech/kurtosis/core/launcher v0.0.0-20260304051451-6e6b1bd61278
 
-replace github.com/kurtosis-tech/kurtosis/core/server v0.0.0 => github.com/kurtosis-tech/kurtosis/core/server v0.0.0-20260304190913-6e6b1bd61278
+replace github.com/kurtosis-tech/kurtosis/core/server v0.0.0 => github.com/kurtosis-tech/kurtosis/core/server v0.0.0-20260304051451-6e6b1bd61278
 
-replace github.com/kurtosis-tech/kurtosis/grpc-file-transfer/golang v0.0.0 => github.com/kurtosis-tech/kurtosis/grpc-file-transfer/golang v0.0.0-20260304190913-6e6b1bd61278
+replace github.com/kurtosis-tech/kurtosis/grpc-file-transfer/golang v0.0.0 => github.com/kurtosis-tech/kurtosis/grpc-file-transfer/golang v0.0.0-20260304051451-6e6b1bd61278
 
-replace github.com/kurtosis-tech/kurtosis/name_generator v0.0.0 => github.com/kurtosis-tech/kurtosis/name_generator v0.0.0-20260304190913-6e6b1bd61278
+replace github.com/kurtosis-tech/kurtosis/name_generator v0.0.0 => github.com/kurtosis-tech/kurtosis/name_generator v0.0.0-20260304051451-6e6b1bd61278
 
-replace github.com/kurtosis-tech/kurtosis/metrics-library/golang v0.0.0 => github.com/kurtosis-tech/kurtosis/metrics-library/golang v0.0.0-20260304190913-6e6b1bd61278
+replace github.com/kurtosis-tech/kurtosis/metrics-library/golang v0.0.0 => github.com/kurtosis-tech/kurtosis/metrics-library/golang v0.0.0-20260304051451-6e6b1bd61278
 
-replace github.com/kurtosis-tech/kurtosis/kurtosis_version v0.0.0 => github.com/kurtosis-tech/kurtosis/kurtosis_version v0.0.0-20260304190913-6e6b1bd61278
+replace github.com/kurtosis-tech/kurtosis/kurtosis_version v0.0.0 => github.com/kurtosis-tech/kurtosis/kurtosis_version v0.0.0-20260304051451-6e6b1bd61278
 
-replace github.com/kurtosis-tech/kurtosis/path-compression v0.0.0 => github.com/kurtosis-tech/kurtosis/path-compression v0.0.0-20260304190913-6e6b1bd61278
+replace github.com/kurtosis-tech/kurtosis/path-compression v0.0.0 => github.com/kurtosis-tech/kurtosis/path-compression v0.0.0-20260304051451-6e6b1bd61278
 
-replace github.com/kurtosis-tech/stacktrace v0.0.0 => github.com/kurtosis-tech/stacktrace v0.0.0-20260304190913-6e6b1bd61278
