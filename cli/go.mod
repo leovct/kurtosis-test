@@ -125,4 +125,3 @@ replace github.com/kurtosis-tech/kurtosis/metrics-library/golang v0.0.0 => githu
 replace github.com/kurtosis-tech/kurtosis/kurtosis_version v0.0.0 => github.com/kurtosis-tech/kurtosis/kurtosis_version v0.0.0-20260304051451-6e6b1bd61278
 
 replace github.com/kurtosis-tech/kurtosis/path-compression v0.0.0 => github.com/kurtosis-tech/kurtosis/path-compression v0.0.0-20260304051451-6e6b1bd61278
-
