@@ -140,6 +140,7 @@ func toStarlarkServiceConfig(serviceName string, serviceConfig *service.ServiceC
 		starlark.String(serviceConfig.GetContainerImageName()), // image
 		ports,       // ports
 		publicPorts, // publicPorts
+		starlark.Bool(serviceConfig.GetPublishUdp()), // publish_udp
 		files,       // files
 		stringArrayToStarlarkList(serviceConfig.GetEntrypointArgs()), // entrypointArgs
 		stringArrayToStarlarkList(serviceConfig.GetCmdArgs()),        // cmdArgs

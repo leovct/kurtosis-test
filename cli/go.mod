@@ -5,7 +5,7 @@ go 1.23.0
 toolchain go1.23.6
 
 require (
-	github.com/kurtosis-tech/kurtosis/api/golang v1.14.1
+	github.com/kurtosis-tech/kurtosis/api/golang v1.16.5
 	github.com/kurtosis-tech/kurtosis/container-engine-lib v0.0.0
 	github.com/kurtosis-tech/kurtosis/core/files_artifacts_expander v0.0.0 // indirect
 	github.com/kurtosis-tech/kurtosis/name_generator v0.0.0 // indirect
