@@ -159,6 +159,13 @@ func toStarlarkServiceConfig(serviceName string, serviceConfig *service.ServiceC
 		filesToBeMoved,      // files_to_be_moved
 		starlark.Bool(serviceConfig.GetTiniEnabled()), // tini_enabled
 		starlark.Bool(serviceConfig.GetTtyEnabled()),  // tty_enabled
+		starlark.None,                                 // TODO devices
+		starlark.None,                                 // TODO publish_udp
+		starlark.None,                                 // TODO capabilities
+		starlark.None,                                 // TODO gpu
+		starlark.None,                                 // TODO privileged
+		starlark.None,                                 // TODO host_pid_namespace
+		starlark.None,                                 // TODO bind_mounts
 	}
 
 	argumentDefinitions := service_config.NewServiceConfigType().Arguments
