@@ -1,9 +1,9 @@
 [tools]
 
 # Core dependencies
-go = "1.21.13"
-just = "1.37.0"
+go = "1.27.3"
+just = "1.59.0"
 
 # Go dependencies
-"ubi:golangci/golangci-lint" = "v1.63.4"
-"ubi:goreleaser/goreleaser" = "2.5.1"
+"ubi:golangci/golangci-lint" = "v2.15.0"
+"ubi:goreleaser/goreleaser" = "2.18.3"
