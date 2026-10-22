@@ -228,7 +228,7 @@ func tolerationsToStarlarkList(tolerations []v1.Toleration) (*starlark.List, *st
 			int64PointerToStarlarkValueMaybe(toleration.TolerationSeconds),
 		}
 
-		argumentDefinitions := service_config.NewTolerationType().KurtosisBaseBuiltin.Arguments
+		argumentDefinitions := service_config.NewTolerationType().Arguments
 		argumentValuesSet := builtin_argument.NewArgumentValuesSet(argumentDefinitions, args)
 		kurtosisDefaultValue, interpretationErr := kurtosis_type_constructor.CreateKurtosisStarlarkTypeDefault(directory.DirectoryTypeName, argumentValuesSet)
 		if interpretationErr != nil {
@@ -300,7 +300,7 @@ func directoryToStarlarkValue(fileArtifactNames []string) (*directory.Directory,
 }
 
 func directoryArgsToDirectory(args []starlark.Value) (*directory.Directory, *startosis_errors.InterpretationError) {
-	argumentDefinitions := directory.NewDirectoryType().KurtosisBaseBuiltin.Arguments
+	argumentDefinitions := directory.NewDirectoryType().Arguments
 	argumentValuesSet := builtin_argument.NewArgumentValuesSet(argumentDefinitions, args)
 	kurtosisDefaultValue, interpretationErr := kurtosis_type_constructor.CreateKurtosisStarlarkTypeDefault(directory.DirectoryTypeName, argumentValuesSet)
 	if interpretationErr != nil {

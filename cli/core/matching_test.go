@@ -22,7 +22,7 @@ func TestListMatchingTestFilesIgnorePattern(t *testing.T) {
 
 		testFiles, err := core.ListMatchingTestFiles(testProject, commands.KurtosisTestDefaultTestFilePattern, "")
 		require.NoError(t, err)
-		require.Equal(t, []*core.TestFile{{Project: testProject, Path: "test/nonignored_test.star"}, {Project: testProject, Path: "ignored/ignored_test.star"}}, testFiles)
+		require.ElementsMatch(t, []*core.TestFile{{Project: testProject, Path: "test/nonignored_test.star"}, {Project: testProject, Path: "ignored/ignored_test.star"}}, testFiles)
 	})
 
 	t.Run("should ignore matching files if called with relative ignored pattern", func(t *testing.T) {

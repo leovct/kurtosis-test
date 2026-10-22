@@ -24,12 +24,12 @@ type KurtosisTestValueStore struct {
 func CreateValueStores(enclaveDB *enclave_db.EnclaveDB, starlarkValueSerde *kurtosis_types.StarlarkValueSerde) (*runtime_value_store.RuntimeValueStore, *interpretation_time_value_store.InterpretationTimeValueStore, error) {
 	runtimeValueStore, err := runtime_value_store.CreateRuntimeValueStore(starlarkValueSerde, enclaveDB)
 	if err != nil {
-		return nil, nil, fmt.Errorf("An error occurred creating the runtime value store: %w", err)
+		return nil, nil, fmt.Errorf("an error occurred creating the runtime value store: %w", err)
 	}
 
 	interpretationTimeValueStore, err := interpretation_time_value_store.CreateInterpretationTimeValueStore(enclaveDB, starlarkValueSerde)
 	if err != nil {
-		return nil, nil, fmt.Errorf("An error occurred while creating the interpretation time value store: %w", err)
+		return nil, nil, fmt.Errorf("an error occurred while creating the interpretation time value store: %w", err)
 	}
 
 	return runtimeValueStore, interpretationTimeValueStore, nil
