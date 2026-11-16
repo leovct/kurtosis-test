@@ -4,10 +4,10 @@ go 1.27.3
 
 require (
 	github.com/bmatcuk/doublestar/v4 v4.9.1
-	github.com/kurtosis-tech/kurtosis/api/golang v1.22.2
+	github.com/kurtosis-tech/kurtosis/api/golang v1.23.0
 	github.com/kurtosis-tech/kurtosis/container-engine-lib v0.0.0
 	github.com/kurtosis-tech/kurtosis/core/launcher v0.0.0
-	github.com/kurtosis-tech/kurtosis/core/server v0.0.0-20261021114317-58312d270587
+	github.com/kurtosis-tech/kurtosis/core/server v0.0.0-20261113120259-0269cf512ef4
 	github.com/sirupsen/logrus v1.10.2
 	github.com/spf13/cobra v1.8.1
 	github.com/stretchr/testify v1.12.1
@@ -23,6 +23,7 @@ require (
 	github.com/Microsoft/go-winio v0.6.2 // indirect
 	github.com/ProtonMail/go-crypto v1.3.0 // indirect
 	github.com/STARRY-S/zip v0.2.3 // indirect
+	github.com/adrg/xdg v0.5.3 // indirect
 	github.com/andybalholm/brotli v1.2.0 // indirect
 	github.com/bodgit/plumbing v1.3.0 // indirect
 	github.com/bodgit/sevenzip v1.6.1 // indirect
@@ -60,7 +61,7 @@ require (
 	github.com/kurtosis-tech/kurtosis/grpc-file-transfer/golang v0.0.0 // indirect
 	github.com/kurtosis-tech/kurtosis/metrics-library/golang v0.0.0 // indirect
 	github.com/kurtosis-tech/kurtosis/name_generator v0.0.0 // indirect
-	github.com/kurtosis-tech/kurtosis/path-compression v0.0.0-20261021114317-58312d270587 // indirect
+	github.com/kurtosis-tech/kurtosis/path-compression v0.0.0-20261113120259-0269cf512ef4 // indirect
 	github.com/kurtosis-tech/stacktrace v0.0.0-20211028211901-1c67a77b5409 // indirect
 	github.com/mattn/go-shellwords v1.0.12 // indirect
 	github.com/mgutz/str v1.2.0 // indirect
@@ -115,21 +116,21 @@ require (
 	sigs.k8s.io/structured-merge-diff/v6 v6.4.2 // indirect
 )
 
-replace github.com/kurtosis-tech/kurtosis/container-engine-lib v0.0.0 => github.com/kurtosis-tech/kurtosis/container-engine-lib v0.0.0-20261021114317-58312d270587
+replace github.com/kurtosis-tech/kurtosis/container-engine-lib v0.0.0 => github.com/kurtosis-tech/kurtosis/container-engine-lib v0.0.0-20261113120259-0269cf512ef4
 
-replace github.com/kurtosis-tech/kurtosis/core/files_artifacts_expander v0.0.0 => github.com/kurtosis-tech/kurtosis/core/files_artifacts_expander v0.0.0-20261021114317-58312d270587
+replace github.com/kurtosis-tech/kurtosis/core/files_artifacts_expander v0.0.0 => github.com/kurtosis-tech/kurtosis/core/files_artifacts_expander v0.0.0-20261113120259-0269cf512ef4
 
-replace github.com/kurtosis-tech/kurtosis/core/launcher v0.0.0 => github.com/kurtosis-tech/kurtosis/core/launcher v0.0.0-20261021114317-58312d270587
+replace github.com/kurtosis-tech/kurtosis/core/launcher v0.0.0 => github.com/kurtosis-tech/kurtosis/core/launcher v0.0.0-20261113120259-0269cf512ef4
 
-replace github.com/kurtosis-tech/kurtosis/grpc-file-transfer/golang v0.0.0 => github.com/kurtosis-tech/kurtosis/grpc-file-transfer/golang v0.0.0-20261021114317-58312d270587
+replace github.com/kurtosis-tech/kurtosis/grpc-file-transfer/golang v0.0.0 => github.com/kurtosis-tech/kurtosis/grpc-file-transfer/golang v0.0.0-20261113120259-0269cf512ef4
 
-replace github.com/kurtosis-tech/kurtosis/name_generator v0.0.0 => github.com/kurtosis-tech/kurtosis/name_generator v0.0.0-20261021114317-58312d270587
+replace github.com/kurtosis-tech/kurtosis/name_generator v0.0.0 => github.com/kurtosis-tech/kurtosis/name_generator v0.0.0-20261113120259-0269cf512ef4
 
-replace github.com/kurtosis-tech/kurtosis/metrics-library/golang v0.0.0 => github.com/kurtosis-tech/kurtosis/metrics-library/golang v0.0.0-20261021114317-58312d270587
+replace github.com/kurtosis-tech/kurtosis/metrics-library/golang v0.0.0 => github.com/kurtosis-tech/kurtosis/metrics-library/golang v0.0.0-20261113120259-0269cf512ef4
 
-replace github.com/kurtosis-tech/kurtosis/api/golang v0.84.10 => github.com/kurtosis-tech/kurtosis/api/golang v1.22.2
+replace github.com/kurtosis-tech/kurtosis/api/golang v0.84.10 => github.com/kurtosis-tech/kurtosis/api/golang v1.23.0
 
-replace github.com/kurtosis-tech/kurtosis/kurtosis_version v0.0.0 => github.com/kurtosis-tech/kurtosis/kurtosis_version v0.0.0-20261021114317-58312d270587
+replace github.com/kurtosis-tech/kurtosis/kurtosis_version v0.0.0 => github.com/kurtosis-tech/kurtosis/kurtosis_version v0.0.0-20261113120259-0269cf512ef4
 
 // Old transitive genproto still ships rpc/status, making the import ambiguous with googleapis/rpc
 replace google.golang.org/genproto => google.golang.org/genproto v0.0.0-20261019180522-ce908d29299b
